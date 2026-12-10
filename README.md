@@ -22,6 +22,6 @@ Claude Code · Codex · Gemini · Python · Node.js / Electron · Tone.js · Liv
 
 ## 📮 找到我
 
-B 站 / 抖音搜「吟游诗人小克」
+B 站 搜「影舞君」/「吟游诗人小克」
 
 <div align="center"><sub>🌼 一路漫游，一路唱给你听</sub></div>
