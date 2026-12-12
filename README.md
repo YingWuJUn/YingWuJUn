@@ -14,7 +14,7 @@
 - **《小克漫游指南》**：B 站「影舞君」上的科普节目，聊 AI 工具、开源项目和各种脑洞。画面、配音、配乐都由 AI 和代码完成。
 - **AI Bard**：一个能换角色、接各种 AI 的桌面宠物（Electron，Windows / macOS），默认角色就是小克。
 - **[献给爱丽丝的花束](https://github.com/YingWuJUn/Flowers_for_Alice)**：和 AI 合写的双日志科幻中篇，约 3.3 万字。
-- **[阿卡姆图书馆](https://github.com/YingWuJUn/Arkham_Library-LCG-)**：《诡镇奇谈：卡牌版》的离线中文资料库，收录官方卡牌图鉴、规则百科和历版禁限表。
+- **[阿卡姆图书馆](https://github.com/YingWuJUn/Arkham_Library-LCG-)**：《诡镇奇谈：卡牌版》的在线/离线中文资料库，收录官方卡牌图鉴、规则百科和历版禁限表。
 
 ## 🧰 常用工具
 
